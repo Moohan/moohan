@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">James Hayes (n&#233; McMahon)&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 9, Total Commits  (last year) : 1304, Total PRs: 1522, Total Issues: 418, Contributed to (last year): 49</desc>
+        <desc id="descId">Total Stars Earned: 9, Total Commits  (last year) : 1325, Total PRs: 1522, Total Issues: 418, Contributed to (last year): 49</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 79.34567013723533;
+        stroke-dashoffset: 79.28192618559109;
       }
     }
   
